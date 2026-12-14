@@ -199,7 +199,7 @@ footer{{margin-top:22px;font-size:12px;color:#667}}
 <div class="kpi"><div class="label">Leads loaded</div><div class="value">{total}</div><div class="sub">{pct_full} of batch slots full</div></div>
 <div class="kpi"><div class="label">Emails sent</div><div class="value">{sent}</div><div class="sub">this campaign</div></div>
 <div class="kpi"><div class="label">Replies</div><div class="value">{replied}</div><div class="sub">reply rate {reply_rate}</div></div>
-<div class="kpi"><div class="label">Booked calls</div><div class="value">{booked}</div><div class="sub">goal: 4 in 4 months</div></div>
+<div class="kpi"><div class="label">Booked calls</div><div class="value">{booked}</div><div class="sub">confirmed calls</div></div>
 <div class="kpi"><div class="label">Conversion</div><div class="value">{conv_rate}</div><div class="sub">{booked} booked out of {sent} sent</div></div>
 <div class="kpi"><div class="label">Unsubscribed</div><div class="value">{unsub}</div><div class="sub">never emailed again</div></div>
 </section>
